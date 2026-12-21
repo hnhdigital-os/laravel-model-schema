@@ -1,7 +1,11 @@
 {
     "name": "hnhdigital-os/laravel-model-schema",
     "description": "Changes how the Eloquent Model provides attributes.",
-    "keywords": ["laravel","illuminate","attributes"],
+    "keywords": [
+        "laravel",
+        "illuminate",
+        "attributes"
+    ],
     "license": "MIT",
     "authors": [
         {
@@ -11,12 +15,12 @@
     ],
     "require": {
         "php": "^8.0",
-        "laravel/framework": "^9.21|^10.0",
+        "laravel/framework": "^9.21|^10.0|^11.0|^12.0|^13.0",
         "hnhdigital-os/laravel-null-carbon": "~3.0"
     },
     "require-dev": {
-        "illuminate/database": "^9.21|^10.0",
-        "orchestra/testbench": "^7.0|^8.0",
+        "illuminate/database": "^9.21|^10.0|^11.0|^12.0|^13.0",
+        "orchestra/testbench": "^7.0|^8.0|^9.0|^10.0|^11.0",
         "phpunit/phpunit": "^9.3"
     },
     "autoload": {
@@ -36,5 +40,5 @@
         "sort-packages": true
     },
     "prefer-stable": true,
-    "minimum-stability" : "dev"
+    "minimum-stability": "dev"
 }
